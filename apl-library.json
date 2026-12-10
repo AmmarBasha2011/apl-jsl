@@ -3,7 +3,7 @@
  "package": "jsl",
  "version": "1.0.0",
  "title": "مكتبة jsl للغة APL",
- "description": "مكتبة jsl للغة APL. كلمات عربية للغة APL تلف حزمة jsl.",
+ "description": "كتابة مخططات JSON بلغة مخصّصة بأسماء عربية: المستندات وخلفياتها.",
  "entry": "jsl_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
