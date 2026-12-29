@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة jsl للغة APL
 
 مكتبة jsl للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `jsl`.
